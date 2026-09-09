@@ -1,7 +1,7 @@
 #!/bin/bash
 # Usage: ./rowset.sh (clang++|g++|icpx) [compiler_args [g++_suffix]]
-# Example (macOS): ./rowset.sh g++ "-DNDEBUG -Wno-stringop-overflow" -15
-# Example (Intel Xeon Phi): ./rowset.sh icpx "-DNDEBUG -xcommon-avx512"
+# Example (macOS): ./rowset.sh g++ "-DNDEBUG -Wno-stringop-overflow" -16
+# Example (icx): ./rowset.sh icpx "-DNDEBUG -xcommon-avx512"
 if [ $# -lt 1 ] || [ $# -gt 3 ]
 then
 	echo "$0 CXX [ CFLAGS [ G++SUFFIX ] ]"
