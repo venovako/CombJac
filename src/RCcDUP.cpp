@@ -1,6 +1,7 @@
 // enlarge the strategy from N to M=2*N
 #include "defs.hpp"
 #include <cstdlib>
+#include <ios>
 #include <fstream>
 #include <iomanip>
 #include <iostream>

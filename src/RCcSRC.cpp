@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <cstdlib>
 #include <cstring>
+#include <ios>
 #include <fstream>
 #include <iomanip>
 #include <iostream>
